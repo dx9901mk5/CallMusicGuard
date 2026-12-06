@@ -11,6 +11,18 @@ Automatically pauses your music during messaging-app calls and resumes it afterw
 
 ## 更新紀錄 / Changelog
 
+### v1.6.15（2026-12-07）
+- 偵測到 Android CN 時，首頁才會出現「Shizuku 輔助強化」開關；通話後音樂沒恢復時，可請它補送播放指令。
+- A "Shizuku assist" switch appears only when the Android CN app is detected; if music does not resume after a call, it can send a play command.
+
+### v1.6.14（2026-12-07）
+- 首頁 Pro 卡片新增獨立的「兌換碼」入口；修正 Pro 視窗在小螢幕被截斷的問題。
+- Added a dedicated "Redeem code" entry on the Pro card; fixed the Pro dialog being cut off on small screens.
+
+### v1.6.13（2026-12-07）
+- 新增「回報問題」：在「關於」視窗可先檢視診斷記錄，再用電子郵件寄給開發者。記錄不含來電者姓名、通知內容或個人資料，也不會自動上傳。
+- New "Report a problem": in the About dialog you can read a diagnostic log first, then email it to the developer. It contains no caller names, notification content or personal data, and is never uploaded automatically.
+
 ### v1.6.12（2026-11-29）
 - 授權狀態改為每台裝置各自驗證，不隨系統備份轉移。
 - 購買驗證加入 Google Play Integrity 檢查。

@@ -1,6 +1,6 @@
 # Privacy Policy for CallMusicGuard
 
-**Last Updated:** 2026-11-29
+**Last Updated:** 2026-12-07
 
 This Privacy Policy describes how **CallMusicGuard** (`com.dx9901mk5.callmusicguard`) handles information when you use the application.
 
@@ -13,9 +13,13 @@ This Privacy Policy describes how **CallMusicGuard** (`com.dx9901mk5.callmusicgu
 - Device bindings cannot be removed or transferred by users.
 - As part of that verification, the app also requests a Google Play Integrity token and sends it to our server, which asks Google whether the request comes from the genuine app on a genuine device. Google processes this under the [Google Privacy Policy](https://policies.google.com/privacy).
 
-## 3. No Ads & No Third-Party Tracking
+## 3. Optional Problem Report (User-Initiated)
+- The app keeps a small diagnostic log **on your device only**. It records event names and times (for example "call detected", "music paused", "playback resumed"), the app version, Android version, device brand and model, and the package names of the call and music apps **you selected**.
+- It does **not** record caller names, notification titles or text, contacts, accounts, location, advertising IDs or any other personal data. Values are filtered so that free-form text cannot be stored.
+- The log is **never uploaded automatically**. Choosing "Report a problem" shows you the exact content first; it is sent to the developer only if you press Send and confirm in your own email app. You can clear the log at any time from the same screen.
+## 4. No Ads & No Third-Party Tracking
 - CallMusicGuard contains **no advertisements**, **no analytics SDKs**, and **no third-party tracking**.
 
-## 4. Contact
+## 5. Contact
 If you have any questions about this Privacy Policy, please contact the developer via GitHub:  
 https://github.com/dx9901mk5/CallMusicGuard/issues
