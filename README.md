@@ -11,9 +11,15 @@ Automatically pauses your music during messaging-app calls and resumes it afterw
 
 ## 更新紀錄 / Changelog
 
+### v1.6.16（2026-12-07）
+- 輔助開關改名為「進階輔助」，只有偵測到 Android CN 時才會出現。
+- 「回報問題」明確標示：記錄只用於診斷 App 問題，不涉及個人隱私。
+- The assist switch is now called "Advanced assist" and appears only when the Android CN app is detected.
+- "Report a problem" states clearly that the log is used only to diagnose app problems and does not involve privacy.
+
 ### v1.6.15（2026-12-07）
-- 偵測到 Android CN 時，首頁才會出現「Shizuku 輔助強化」開關；通話後音樂沒恢復時，可請它補送播放指令。
-- A "Shizuku assist" switch appears only when the Android CN app is detected; if music does not resume after a call, it can send a play command.
+- 偵測到 Android CN 時，首頁才會出現輔助開關；通話後音樂沒恢復時，可請它補送播放指令。
+- An assist switch appears only when the Android CN app is detected; if music does not resume after a call, it can send a play command.
 
 ### v1.6.14（2026-12-07）
 - 首頁 Pro 卡片新增獨立的「兌換碼」入口；修正 Pro 視窗在小螢幕被截斷的問題。
